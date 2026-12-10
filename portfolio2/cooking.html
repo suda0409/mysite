@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="cooking" content="width=device-width, initial-scale=1">
+  <title>cooking</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="cooking.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        Portfolio
+      </a>
+      <nav class="site-nav">
+        <ul class="nav-list">
+          <li><a href="index.html#works">Works</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="cooking">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 class="section-title">料理レシピ一覧</h2>
+            <p class="section-lead">料理レシピをカテゴリー別で参照できます。<br>毎日の献立をサポートします！</p>
+          </div>  
+        </div>
+        <div class="cooking-tabs" role="tablist" aria-label="料理のカテゴリ">
+          <button type="button" class="cooking-tab" role="tab" data-category="all" aria-selected="true" aria-controls="course-list" tabindex="0">すべて</button>
+          <button type="button" class="cooking-tab" role="tab" data-category="japanese-food" aria-selected="false" aria-controls="course-list" tabindex="-1">和食</button>
+          <button type="button" class="cooking-tab" role="tab" data-category="chinese-food" aria-selected="false" aria-controls="course-list" tabindex="-1">中華</button>
+          <button type="button" class="cooking-tab" role="tab" data-category="sweets" aria-selected="false" aria-controls="course-list" tabindex="-1">スイーツ</button>
+        </div>
+        <p class="cooking-count" id="cooking-count" role="status"></p>
+        <ul class="cooking-list" id="cooking-list" role="tabpanel"></ul>
+       <p class="article-back"><a class="button button-ghost" href="index.html">← トップページへ戻る</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a class="logo" href="index.html">
+          Portfolio
+        </a>
+        <ul class="footer-links">
+          <li><a href="index.html#works">Works</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <p class="copyright">@SUDA HIYORI PORTFOLIO</p>
+    </div>
+  </footer>
+</body>
+</html>
