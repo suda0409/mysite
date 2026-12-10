@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="countdown" content="width=device-width, initial-scale=1">
+  <title>countdown</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="countdown.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        Portfolio
+      </a>
+      <nav class="site-nav">
+        <ul class="nav-list">
+          <li><a href="index.html#works">Works</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="countdown">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <h2 class="section-title">カウントダウン</h2>
+            <p class="section-lead">2027年までのカウントダウン！<br>やり残したことがないようにしましょう！</p>
+          </div>
+        </div>
+        <div class="countdown">
+            <p class="countdown-label">2027年まで</p>
+            <ul class="countdown-units">
+              <li class="countdown-unit"><span class="countdown-value" id="cd-days">0</span><span class="countdown-name">DAYS</span></li>
+              <li class="countdown-unit"><span class="countdown-value" id="cd-hours">0</span><span class="countdown-name">HOURS</span></li>
+              <li class="countdown-unit"><span class="countdown-value" id="cd-minutes">0</span><span class="countdown-name">MIN</span></li>
+              <li class="countdown-unit"><span class="countdown-value" id="cd-seconds">0</span><span class="countdown-name">SEC</span></li>
+            </ul>
+            <p class="countdown-note" id="countdown-note" role="status"></p>
+            <p class="hero-until" id="until-at"></p>  
+        </div>
+        <p class="article-back"><a class="button button-ghost" href="index.html">← トップページへ戻る</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a class="logo" href="index.html">
+          Portfolio
+        </a>
+        <ul class="footer-links">
+          <li><a href="index.html#works">Works</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <p class="copyright">@SUDA HIYORI PORTFOLIO</p>
+    </div>
+  </footer>
+</body>
+</html>
