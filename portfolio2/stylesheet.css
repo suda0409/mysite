@@ -1,0 +1,1027 @@
+/* ── 共通・ヘッダー ── */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #2b3a42;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: #0f8a5f;
+  cursor: pointer;
+}
+
+.site-header {
+  border-bottom: 1px solid #e4ebee;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 50px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #0f8a5f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  color: #4a5a63;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+/* ── hero ── */
+
+.hero {
+  padding-top: 112px;
+  background-color: #f2f8f5;
+}
+
+.hero-copy {
+  text-align: center;
+}
+
+.eyebrow {
+  color: #0f8a5f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+}
+
+.hero-en {
+  margin-top: 24px;
+  color: #0f8a5f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 88px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.hero-title {
+  margin-top: 32px;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+.hero-lead {
+  max-width: 560px;
+  margin: 24px auto 0;
+  color: #4a5a63;
+  line-height: 2;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.button {
+  display: inline-block;
+  padding: 16px 32px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button-primary {
+  background-color: #0f8a5f;
+  color: #ffffff;
+}
+
+/* ── works ── */
+
+.section {
+  padding-top: 128px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px 64px;
+  margin-bottom: 56px;
+}
+
+.section-title {
+  margin-top: 16px;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
+}
+
+.section-lead {
+  max-width: 440px;
+  color: #4a5a63;
+  font-size: 15px;
+  line-height: 2;
+  margin-top: 30px;
+}
+
+.works{
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 20px;
+  text-align: center;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-content: center;
+  align-items: center;
+}
+
+.work {
+  position: relative;
+  text-align: center;
+  background-color: #ffffff;
+  border: 1px solid #e4ebee;
+  border-radius: 30px;
+  padding: 20px;
+  width: 250px;
+  height: auto;
+  margin: 0 auto;
+  flex: 1 1 280px;
+}
+
+.work-icon {
+  position: relative;
+  display: inline-block;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+}
+
+.text-contents {
+  text-align: left;
+  display: inline-block;
+  font-size: 13px;
+  color: #b3aeb5;
+}
+
+/* ── abouts ── */
+
+.abouts{
+  display: flex;
+  align-items: center;
+  padding: 30px;
+ }
+
+ .about-img{
+  align-items: center;
+ }
+
+ .about-img img{
+  border-radius: 30px;
+  width: 300px;
+  height: auto;
+ }
+
+.about-text {
+  width: 80%;
+  padding: 30px;
+  flex-direction: column;
+  display: inline-block;
+
+}
+
+.about-text-content{
+  display: flex;
+  padding: 5px;
+}
+
+.about-text span {
+  font-weight: bold;
+}
+
+.about-text p {
+  margin-left: 20px;
+  color: #b3aeb5;
+}
+
+/* ── contact ── */
+
+.contact-form {
+  flex: 1 1 560px;
+  padding: 32px;
+  border: 1px solid #0f8a5f(255, 255, 255, 0.1);
+  border-radius: 24px;
+  background-color: #f2f8f5;
+}
+
+.form-group {
+  margin: 0 0 40px;
+  padding: 0;
+  border: none;
+}
+
+.form-legend {
+  margin-bottom: 16px;
+  padding: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.form-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px 24px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.form-fields .form-field {
+  margin-bottom: 0;
+}
+
+.form-label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.form-required {
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background-color: #ff3ea5;
+  color: #07060f;
+  font-size: 11px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #0f8a5f;
+  border-radius: 10px;
+  background-color: #0f8a5ff;
+  color: #f4f1ff;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.form-input::placeholder {
+  color: #b3aeb5;
+}
+
+.form-input:focus {
+  border-color: #22e4ff;
+  color: #07060f;
+  outline: none;
+}
+
+.form-input:not(:placeholder-shown) {
+  color: #07060f;
+}
+
+.form-textarea {
+  resize: vertical;
+}
+
+.form-hint {
+  margin: 0;
+  font-size: 12px;
+  color: #a9a3c9;
+}
+
+.form-agree {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.form-submit {
+  width: 100%;
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+.form-status {
+  min-height: 1.8em;
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: #ff4d6d;
+}
+
+/* 欄の下のエラー。空のときは高さ 0 で、エラーが入ったときだけ場所を取る */
+.form-error {
+  margin: 0;
+  font-size: 12px;
+  color: #ff4d6d;
+}
+
+.form-error:empty {
+  display: none;
+}
+
+/* 送信したあと、エラーが出ている欄は触っていなくても赤い枠にする（:user-invalid は触った欄にしか当たらないため） */
+.form-field:has(.form-error:not(:empty)) .form-input {
+  border-color: #ff4d6d;
+}
+
+/* お問い合わせ完了のダイアログ */
+.confirm-dialog {
+  width: min(560px, 100% - 32px);
+  padding: 40px 32px 32px;
+  border: none;
+  border-radius: 24px;
+  background-color: #0f8a5f;
+  color: #f4f1ff;
+}
+
+.confirm-dialog::backdrop {
+  background-color: rgba(7, 6, 15, 0.8);
+}
+
+.dialog-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #f4f1ff;
+  border-radius: 50%;
+  background-color: transparent;
+  color: #f4f1ff;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.confirm-title {
+  margin: 0 0 20px;
+  font-size: 20px;
+}
+
+/* ── simulatorページ（simulator.html） ── */
+
+.price-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.price-card {
+  flex: 1 1 260px;
+  padding: 32px 24px;
+  border: 1px solid #e4ebee;
+  border-radius: 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.price-card-featured {
+  border: 2px solid #0f8a5f;
+}
+
+.price-badge {
+  display: inline-block;
+  padding: 2px 12px;
+  margin-bottom: 12px;
+  border-radius: 999px;
+  background-color: #0f8a5f;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.price-name {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.price-value {
+  margin-top: 8px;
+  color: #0f8a5f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 32px;
+  line-height: 1.4;
+}
+
+.price-text {
+  margin-top: 16px;
+  color: #4a5a63;
+  font-size: 14px;
+}
+
+.simulator {
+  margin-top: 40px;
+  padding: 32px 24px;
+  border: 1px solid #e4ebee;
+  border-radius: 20px;
+  background-color: #f7f9fa;
+}
+
+.simulator-title {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.simulator-condition {
+  margin-bottom: 16px;
+  color: #4a5a63;
+}
+
+
+.simulator .button {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.sim-plans {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.sim-plan {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 24px;
+  border: 1px solid #cfd9dd;
+  border-radius: 16px;
+  background-color: #ffffff;
+  color: #2b3a42;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+}
+
+.sim-plan-name {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.sim-plan-price {
+  color: #4a5a63;
+  font-size: 12px;
+}
+
+.sim-plan[aria-pressed="true"] {
+  border-color: #0f8a5f;
+  background-color: #0f8a5f;
+  color: #ffffff;
+}
+
+.sim-plan[aria-pressed="true"] .sim-plan-price {
+  color: #ffffff;
+}
+
+.sim-months {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.sim-months input {
+  width: 80px;
+  padding: 8px;
+  border: 1px solid #cfd9dd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.sim-result {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+  align-items: baseline;
+  margin: 20px 0 0;
+}
+
+.sim-result div {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.sim-result dt {
+  color: #4a5a63;
+  font-size: 14px;
+}
+
+.sim-result dd {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#sim-total {
+  color: #0f8a5f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 32px;
+}
+
+.sim-note {
+  min-height: 1.6em;
+  margin-top: 12px;
+  color: #0f8a5f;
+  font-size: 13px;
+}
+
+/* ── 他のページとも共有 ── */
+.button-ghost {
+  background-color: #0f8a5f;
+  color: #ffffff;
+  margin-top: 50px;
+}
+
+/* ── cookingページ（cooking.html） ── */
+
+/* レシピのカテゴリのタブ。選ばれているタブ（aria-selected="true"）を緑にする */
+.cooking-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.cooking-tab {
+  padding: 8px 20px;
+  border: 1px solid #cfd9dd;
+  border-radius: 999px;
+  background-color: #ffffff;
+  color: #2b3a42;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.cooking-tab[aria-selected="true"] {
+  border-color: #0f8a5f;
+  background-color: #0f8a5f;
+  color: #ffffff;
+}
+
+/* 表示しているレシピの数 */
+.cooking-count {
+  margin: 0 0 12px;
+  color: #4a5a63;
+  font-size: 13px;
+}
+
+.cooking-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.cooking-card {
+  position: relative;
+  flex: 1 1 280px;
+  padding: 32px 24px;
+  border: 1px solid #e4ebee;
+  border-radius: 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.cooking-icon {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+}
+
+.cooking-name {
+  margin-top: 16px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.cooking-text {
+  margin-top: 12px;
+  color: #4a5a63;
+  font-size: 14px;
+}
+
+/* ── countdownページ（countdown.html） ── */
+
+/* 年明けまでの残りの文と、日時 */
+.countdown {
+  margin: 16px 0 0;
+  font-family: Menlo, Consolas, monospace;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin: 16px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e4ebee;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-until {
+  margin-top: 20px;
+  font-family: Menlo, Consolas, monospace;
+  font-size: 20px;
+  color: #0f8a5f;
+}
+
+.countdown-label {
+  margin: 0;
+  font-family: Menlo, Consolas, monospace;
+  font-size: 40px;
+  letter-spacing: 2px;
+  color: #0f8a5f;
+}
+
+.countdown-units {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 120px;
+}
+
+.countdown-value {
+  font-family: Impact, "Arial Narrow Bold", sans-serif;
+  font-size: 100px;
+  line-height: 1.1;
+  color: #0f8a5f;
+}
+
+.countdown-name {
+  font-family: Menlo, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #b3aeb5;
+}
+
+.countdown-note {
+  margin: 8px 0 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff3ea5;
+}
+
+.countdown-note:empty {
+  height: 0;
+  margin: 0;
+}
+
+/* ── favoriteページ（favorite.html） ── */
+
+.section-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.section-sub {
+  display: block;
+  margin-top: 12px;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #07060f;
+}
+
+/* 絞り込みのボタンの並び */
+.timetable-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 24px;
+}
+
+.day-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.day-button {
+  padding: 8px 18px;
+  border: 1px solid #0f8a5f;
+  border-radius: 999px;
+  background: none;
+  color: #07060f;
+  font-family: Menlo, Consolas, monospace;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.day-button[aria-pressed="true"]{
+  border-color: #0f8a5f;
+  background-color: #0f8a5f;
+  color: #07060f;
+}
+
+.timetable-count {
+  margin: 16px 0 0;
+  font-family: Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: #07060f;
+}
+
+/* 0 件の案内。display を書くと hidden 属性が効かなくなるので書かない */
+.timetable-empty {
+  margin: 16px 0 0;
+  padding: 24px;
+  border-radius: 16px;
+  background-color: #07060f;
+  font-size: 14px;
+  text-align: center;
+  color: #b3aeb5;
+}
+
+/* 出演のカードの一覧。幅に合わせて列の数が変わる */
+.timetable-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 1 組分のカード*/
+.timetable-item {
+  position: relative;
+  padding: 16px 20px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  border: 1px solid #0f8a5f;
+}
+
+.timetable-time {
+  margin: 0;
+  font-family: Impact, "Arial Narrow Bold", sans-serif;
+  font-size: 28px;
+  line-height: 1.2;
+  color: #0f8a5f;
+}
+
+.timetable-artist {
+  margin: 4px 0;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.timetable-genre {
+  margin: 0;
+  font-size: 13px;
+  color: #b3aeb5;
+}
+
+/* ☆ のボタン。カードの右上に置き、押した状態（aria-pressed="true"）はイエローの地にする */
+.favorite-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid #0f8a5f;
+  border-radius: 50%;
+  background: none;
+  color: #07060f;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.favorite-button[aria-pressed="true"] {
+  border-color: #f8ff4a;
+  background-color: #f8ff4a;
+  color: #07060f;
+}
+
+/* マイタイムテーブル。お気に入りを縦 1 列に並べる */
+.my-timetable {
+  background-color: #ffffff;
+  border: 1px solid #0f8a5f;
+  margin-top: 30px;
+  padding: 15px;
+}
+
+.favorite-count {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #07060f;
+}
+
+.favorite-list {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 1 組分の行。*/
+.favorite-item {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  padding: 12px 16px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background-color: #f8ff4a;
+  border: 1px solid #f8ff4a;
+}
+
+.favorite-time,
+.favorite-artist,
+.favorite-stage {
+  margin: 0;
+}
+
+.favorite-time {
+  font-family: Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: #07060f;
+}
+
+.favorite-artist {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* 0 組の案内。display を書くと hidden 属性が効かなくなるので書かない */
+.favorite-empty {
+  margin: 16px 0 0;
+  font-size: 14px;
+  color: #07060f;
+}
+
+.favorite-clear {
+  margin-top: 16px;
+  padding: 8px 4px;
+  border: none;
+  background: none;
+  color: #07060f;
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* 時間の重なりの警告。空のときは高さを 0 にする */
+.favorite-warning {
+  margin: 8px 0 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ff3ea5;
+}
+
+.favorite-warning:empty {
+  height: 0;
+  margin: 0;
+}
+
+/* 重なっているお気に入りは枠をピンクにし、右に「重なり」の札を CSS だけで出す */
+.favorite-item.is-overlap {
+  border-color: #ff3ea5;
+}
+
+.favorite-item.is-overlap::after {
+  content: "重なり";
+  margin-left: auto;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background-color: #ff3ea5;
+  color: #07060f;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* ── フッター ── */
+
+.site-footer {
+  margin-top: 128px;
+  padding: 10px 0 40px;
+  background-color: #233238;
+  color: #ffffff;
+}
+
+.site-footer .logo {
+  color: #ffffff;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 56px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links a {
+  color: #b9c6cb;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.copyright {
+  margin-top: 40px;
+  color: #8fa1a8;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+/* ナビのリンクで飛ぶとき、なめらかにスクロールする */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ヘッダーはスクロールしても画面上端に残す。本文より手前（z-index: 50）に重ねる */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(12px);
+}
